@@ -32,9 +32,11 @@ Supported Xbox 360 *Blitz The League II* (`4D5707E8`) formats on both platforms:
    - **Files app**: Copy your extracted files, `.iso`, or XBLA container into `Files -> On My iPhone -> Blitz 2 -> game`.
 ### ON RELEASE:
 1. Native Renderer
-2. Cheats
-3. Windows and Most Likely Mobile Builds
-4. Xbox 360 Styled F1 Menu
+2. Fully Working Game
+3. Native Controls for PC and Mobile (No Controller Needed)
+4. Cheats
+5. Windows and Most Likely Mobile Builds
+6. Xbox 360 Styled F1 Menu
 ### ROADMAP:
 1. All Platforms
 2. Mods
